@@ -1,8 +1,23 @@
-# RG35XX_SP_DDLC
-An unofficial muOS / PortMaster converter for Doki Doki Literature Club, using the Ren'Py 8.1.3 runtime. It takes the official PC download from ddlc.moe and builds the port on your computer. It needs Python 3.9 or newer.
+# DDLC patch for muOS (RG35XX SP, 4:3)
 
-It adds gamepad controls, an on-screen keyboard for name entry, and a Screen setting with Auto, 16:9, 3:2 and 4:3. Restart the game after changing it. Narrower shapes may crop some full-screen art.
-
-No game files are included. The converter hasn't yet been tested with the real download, and the port hasn't been tested on hardware by its author or fully played through.
-
+Unofficial patch that builds a muOS / PortMaster port of Doki Doki Literature Club from your own copy.
 Not affiliated with or endorsed by Team Salvato.
+
+This repository contains no game art, audio, story or game files. Get the game from https://ddlc.moe and
+follow https://teamsalvato.com/ip-guidelines. Do not share the built output.
+
+## Build
+1. Download the PC version from https://ddlc.moe.
+2. With Python 3.9 or newer: `python3 convert.py ddlc-win.zip` (use your download's file name).
+3. Copy the resulting `ddlc.zip` to `MUOS/PortMaster/autoinstall/` and open PortMaster.
+
+The converter includes [unrpyc](https://github.com/CensoredUsername/unrpyc) (MIT, see `unrpyc/LICENSE`).
+
+Needs the PortMaster `renpy_8.1.3` runtime, fetched on first launch with Wi-Fi.
+
+## Status
+Screen shape (Auto, 16:9, 3:2, 4:3) is under Settings; restart to apply.
+Tested on desktop Ren'Py 8.1.3 at 640x480. Not fully played through. Some full-screen art may be cropped.
+
+## License
+MIT, for the patch and launcher only. The game belongs to Team Salvato.
